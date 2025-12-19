@@ -1,5 +1,5 @@
 # this is a new file
 
-Print("Hi this is a new file")
-Print("Add your thoughts:")
+print("Hi this is a new file")
+print("Add your thoughts:")
 thoughts = input("thoughts abiut your life: ")
