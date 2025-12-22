@@ -12,3 +12,5 @@ print("Hi karthik experiment")
 variable = 1947
 
 variable = 2003
+
+variable1 = 0000
